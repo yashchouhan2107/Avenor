@@ -1,0 +1,33 @@
+<svg width="320" height="80" viewBox="0 0 320 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Background: Avenor Night -->
+  <rect width="320" height="80" fill="#070F1C" rx="10"/>
+
+  <!-- The Avenor Mark (A with extended crossbar) -->
+  <!-- ViewBox for mark: 48×56, placed at x=20, y=12, scaled to 48×56 -->
+  <g transform="translate(20, 12)">
+    <!-- Left leg -->
+    <line x1="4" y1="52" x2="22" y2="6" stroke="#00D4A1" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Right leg -->
+    <line x1="22" y1="6" x2="40" y2="52" stroke="#00D4A1" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Crossbar: starts at left leg intersection, extends past right leg -->
+    <line x1="11" y1="33" x2="44" y2="33" stroke="#00D4A1" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Wordmark: AVENOR -->
+  <!-- Using geometric sans, letter-spaced -->
+  <text
+    x="86"
+    y="50"
+    font-family="'Syne', 'Futura', 'Century Gothic', 'Arial', sans-serif"
+    font-weight="700"
+    font-size="28"
+    letter-spacing="2.5"
+    fill="#F5F9FF"
+  >AVENOR</text>
+</svg>
